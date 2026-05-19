@@ -3,15 +3,15 @@ echo "Informacion basica del sistema"
 echo "------------------------------"
 echo "Nombre del equipo:"
 hostname
-echo.
+echo
 echo "Usuario actual:"
 whoami
-echo.
+echo
 echo "Fecha y hora actual:"
 date
-echo.
+echo
 echo "Sistema operativo:"
 uname -a
-echo.
+echo
 echo "Tiempo encendido del sistema:"
 uptime
